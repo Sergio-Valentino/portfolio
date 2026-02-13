@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Sergio Valentino Romero</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #0f172a;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            margin-top: 0;
+        }
+        .card a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sergio Valentino Romero</h1>
+    <p>Programador Junior | Laravel | IoT | API REST</p>
+</header>
+
+<section>
+    <h2>Sobre mí</h2>
+    <p>
+        Programador Junior formado en la UTN, con experiencia académica y práctica
+        en el desarrollo de aplicaciones web con Laravel, integración de APIs REST
+        y proyectos IoT utilizando ESP32. Interesado en seguir creciendo profesionalmente
+        en el área de desarrollo de software.
+    </p>
+</section>
+
+<section>
+    <h2>Proyectos</h2>
+
+    <div class="projects">
+
+        <!-- EcoHuerta Smart -->
+        <div class="card">
+            <h3>🌱 EcoHuerta Smart</h3>
+            <p>
+                Proyecto final integrador desarrollado con Laravel e IoT.
+                Sistema de gestión de cultivos con riego automatizado,
+                control de sensores y panel web en tiempo real.
+            </p>
+            <p><strong>Tecnologías:</strong> Laravel, Livewire, MySQL, ESP32, API REST</p>
+            <a href="https://github.com/Sergio-Valentino/ecohuerta-smart" target="_blank">
+                Ver repositorio
+            </a>
+        </div>
+
+        <!-- Seguimiento Escolar -->
+        <div class="card">
+            <h3>📘 Seguimiento Escolar</h3>
+            <p>
+                Aplicación web desarrollada como proyecto académico para
+                la gestión y seguimiento de información escolar.
+            </p>
+            <p><strong>Tecnologías:</strong> Laravel, Blade, MySQL</p>
+            <a href="https://github.com/Sergio-Valentino/seguimiento-escolar" target="_blank">
+                Ver repositorio
+            </a>
+        </div>
+
+        <!-- Mi Proyecto Clima -->
+        <div class="card">
+            <h3>🌤 Mi Proyecto Clima</h3>
+            <p>
+                Aplicación web que consume una API externa de clima
+                para mostrar información meteorológica en tiempo real.
+            </p>
+            <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript</p>
+            <a href="https://github.com/Sergio-Valentino/mi-proyecto-clima" target="_blank">
+                Ver repositorio
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>📧 romerosergiovalentino@gmail.com</p>
+    <p>
+        <a href="https://github.com/Sergio-Valentino" target="_blank">GitHub</a> |
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+    </p>
+</footer>
+
+</body>
+</html>
